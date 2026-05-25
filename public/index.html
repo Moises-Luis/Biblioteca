@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Registro de Estudiantes</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <h1>Registro de Estudiantes</h1>
+
+    <!--
+    Formulario HTML
+    -->
+
+    <form id="formulario">
+
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Nombre"
+            required
+        >
+
+        <input
+            type="text"
+            id="carne"
+            placeholder="Carné"
+            required
+        >
+
+        <input
+            type="text"
+            id="carrera"
+            placeholder="Carrera"
+            required
+        >
+
+        <button type="submit">
+            Guardar
+        </button>
+
+    </form>
+
+    <hr>
+
+    <h2>Estudiantes</h2>
+
+    <ul id="lista"></ul>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
